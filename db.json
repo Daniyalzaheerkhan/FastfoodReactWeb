@@ -1,0 +1,183 @@
+{
+  "branches": [
+    {
+      "id": 1,
+      "name": "Lahore Branch",
+      "location": "Lahore",
+      "managerId": "branch_lhr",
+      "password": "lhr123",
+      "inventory": {
+        "chicken": 50,
+        "beef": 30,
+        "mutton": 20,
+        "bread": 100,
+        "fries": 80,
+        "cheese": 40,
+        "lettuce": 60,
+        "tomato": 35
+      },
+      "employees": [
+        {
+          "id": 1,
+          "name": "Ali Hassan",
+          "contact": "0300-1234567",
+          "email": "ali@branch.com",
+          "position": "Cook"
+        },
+        {
+          "id": 2,
+          "name": "Sara Khan",
+          "contact": "0301-9876543",
+          "email": "sara@branch.com",
+          "position": "Cashier"
+        }
+      ],
+      "reviews": [
+        {
+          "id": 1,
+          "user": "Ahmed Ali",
+          "review": "Great food and service!",
+          "rating": 5,
+          "date": "2024-01-15"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Karachi Branch",
+      "location": "Karachi",
+      "managerId": "branch_khi",
+      "password": "khi123",
+      "inventory": {
+        "chicken": 45,
+        "beef": 25,
+        "mutton": 15,
+        "bread": 90,
+        "fries": 70,
+        "cheese": 35,
+        "lettuce": 55,
+        "tomato": 30
+      },
+      "employees": [
+        {
+          "id": 3,
+          "name": "Hassan Ahmed",
+          "contact": "0321-5555555",
+          "email": "hassan@branch.com",
+          "position": "Manager"
+        }
+      ],
+      "reviews": [
+        {
+          "id": 2,
+          "user": "Fatima Sheikh",
+          "review": "Excellent taste and quick service!",
+          "rating": 4,
+          "date": "2024-01-16"
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Zinger Burger",
+      "price": 450,
+      "category": "burgers",
+      "description": "Crispy chicken fillet with spicy sauce",
+      "image": "https://images.pexels.com/photos/1639562/pexels-photo-1639562.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "ingredients": ["chicken", "bread", "lettuce", "cheese"]
+    },
+    {
+      "id": 2,
+      "name": "Crispy Fries",
+      "price": 150,
+      "category": "sides",
+      "description": "Golden crispy potato fries",
+      "image": "https://images.pexels.com/photos/1893556/pexels-photo-1893556.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "ingredients": ["fries"]
+    },
+    {
+      "id": 3,
+      "name": "Beef Burger",
+      "price": 520,
+      "category": "burgers",
+      "description": "Juicy beef patty with fresh vegetables",
+      "image": "https://images.pexels.com/photos/1556909/pexels-photo-1556909.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "ingredients": ["beef", "bread", "lettuce", "tomato", "cheese"]
+    },
+    {
+      "id": 4,
+      "name": "Chicken Wings",
+      "price": 380,
+      "category": "chicken",
+      "description": "Spicy buffalo chicken wings",
+      "image": "https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "ingredients": ["chicken"]
+    },
+    {
+      "id": 5,
+      "name": "Mutton Karahi",
+      "price": 680,
+      "category": "traditional",
+      "description": "Traditional Pakistani mutton curry",
+      "image": "https://images.pexels.com/photos/5848471/pexels-photo-5848471.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "ingredients": ["mutton"]
+    }
+  ],
+  "offers": [
+    {
+      "id": 1,
+      "title": "Azadi Deal Special",
+      "discount": 25,
+      "description": "Celebrate freedom with 25% off on all items",
+      "validUntil": "2024-12-31",
+      "minOrder": 500
+    },
+    {
+      "id": 2,
+      "title": "Family Bundle",
+      "discount": 30,
+      "description": "30% off on orders above Rs. 1000",
+      "validUntil": "2024-12-25",
+      "minOrder": 1000
+    },
+    {
+      "id": 3,
+      "title": "Student Special",
+      "discount": 15,
+      "description": "15% discount for students",
+      "validUntil": "2024-11-30",
+      "minOrder": 300
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "userId": "user123",
+      "customerName": "Ahmed Khan",
+      "customerEmail": "ahmed@email.com",
+      "customerPhone": "0300-1111111",
+      "branchId": 1,
+      "items": [
+        {
+          "productId": 1,
+          "productName": "Zinger Burger",
+          "quantity": 2,
+          "price": 450
+        }
+      ],
+      "totalAmount": 900,
+      "status": "pending",
+      "orderDate": "2024-01-15T10:30:00Z"
+    }
+  ],
+  "users": [
+    {
+      "id": "admin",
+      "email": "admin@franchise.com",
+      "role": "admin",
+      "name": "System Admin"
+    }
+  ]
+}
